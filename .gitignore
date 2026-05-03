@@ -1,0 +1,11 @@
+/vendor/
+composer.lock
+.phpunit.cache/
+.phpunit.result.cache
+coverage.xml
+.phpstan-cache/
+.php-cs-fixer.cache
+.idea/
+.vscode/
+.scannerwork/
+*.log
